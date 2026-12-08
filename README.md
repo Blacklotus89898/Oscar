@@ -1,5 +1,9 @@
 # OSCP Study, Practice & Documentation
 
+[![CLI](https://github.com/Blacklotus89898/Oscar/actions/workflows/cli.yml/badge.svg)](https://github.com/Blacklotus89898/Oscar/actions/workflows/cli.yml)
+[![release](https://img.shields.io/github/v/release/Blacklotus89898/Oscar)](https://github.com/Blacklotus89898/Oscar/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 > A complete, self-contained knowledge base for the **OffSec Certified Professional (OSCP+)** exam and the PEN-200 course — built for legal, authorized practice on platforms like Hack The Box, OffSec Proving Grounds, and your own lab.
 
 ## ⚖️ Scope & Ethics
@@ -102,3 +106,7 @@ Oscar/
 ## 🚦 Readiness signal
 
 You're likely ready when you can consistently root a "medium" HTB/PG box in **under ~2 hours without walkthroughs**, and complete a small AD set end to end. See [`practice/study-plan.md`](practice/study-plan.md).
+
+## License
+
+[MIT](LICENSE). The notes are for authorized testing only (see Scope & Ethics).
