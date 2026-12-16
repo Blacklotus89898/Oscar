@@ -2,7 +2,7 @@
 
 No single course is enough on its own. What reliably works is **structured course + guided practice + watching experts think**, then volume. This page names the best of each and how to combine them.
 
-> Goal here: become fluent at **easy and medium** HTB boxes (the on-ramp to OSCP). Everything below doubles as OSCP prep — nothing is wasted if you continue to the cert.
+> Goal here: become fluent at **easy and medium** HTB boxes (the on-ramp to OSCP). Everything below doubles as OSCP prep — nothing is wasted if you continue to the cert. Already certified? Jump to [`post-oscp.md`](post-oscp.md).
 
 ---
 

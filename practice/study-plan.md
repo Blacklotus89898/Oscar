@@ -13,7 +13,7 @@ A pass is built on **volume of boxes + solid methodology + clean notes**, not on
 - Work the **PEN-200 course material + exercises** if enrolled. Otherwise use HTB Academy modules (Footprinting, Web, Privesc paths).
 - Drill each topic doc here against 1–2 easy boxes:
   - Enumeration → do 5 easy boxes focusing only on thorough enum.
-  - Web attacks → boxes with web footholds.
+  - Web attacks → boxes with web footholds ([`../03-web/web-attacks.md`](../03-web/web-attacks.md)).
   - Linux & Windows privesc → grind privesc-focused boxes.
 - **Goal:** internalize the loop. Follow the [checklist](../01-methodology/checklist.md) every time.
 

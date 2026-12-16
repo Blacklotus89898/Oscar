@@ -1,6 +1,6 @@
 # Linux Privilege Escalation
 
-> First: **stabilize your shell** ([guide](../04-exploitation/shells-and-transfers.md#upgrading-your-shell)). Then enumerate — automated **and** manual. Read the output; the answer is usually already there.
+> First: **stabilize your shell** ([guide](../04-exploitation/shells-and-transfers.md#upgrading-your-shell-linux)). Then enumerate — automated **and** manual. Read the output; the answer is usually there.
 
 ## Automated enumeration
 
