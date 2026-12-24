@@ -51,6 +51,7 @@ oscar new week-3 -mode htb -scope 10.10.10.0/24 && oscar add 10.10.10.3 Lame && 
 | [`08-password-attacks/`](08-password-attacks/password-attacks.md) | Hydra, hashcat, john, wordlist generation, hash cracking |
 | [`09-reporting/`](09-reporting/report-template.md) | Report template + note-taking discipline |
 | [`10-buffer-overflow/`](10-buffer-overflow/buffer-overflow.md) | Stack BOF workflow (de-emphasized on the exam, but free points if it appears) |
+| [`12-defense/`](12-defense/attack-defense-matrix.md) | **Blue side:** attack→defense matrix (ATT&CK IDs, event IDs, controls), [homelab hardening checklist](12-defense/homelab-hardening.md), [purple-team drills](12-defense/purple-team-drills.md) |
 | [`practice/`](practice/study-plan.md) | 90-day study plan, **[curated box list by topic](practice/box-list.md)**, box tracker, per-box note template |
 | [`cheatsheets/`](cheatsheets/quick-reference.md) | One-page command quick reference |
 | [`resources/`](resources/resources.md) | Curated links, tools, box lists (TJnull), reading, **[best courses to get started](resources/learning-courses.md)**, **[post-OSCP / senior-level roadmap](resources/post-oscp.md)** |
@@ -87,6 +88,10 @@ Oscar/
 │   └── note-taking.md
 ├── 10-buffer-overflow/
 │   └── buffer-overflow.md        32-bit stack BOF workflow
+├── 12-defense/
+│   ├── attack-defense-matrix.md  every technique → signal → control
+│   ├── homelab-hardening.md      tiered checklist to defend your own lab
+│   └── purple-team-drills.md     attack your lab, confirm the alert fires
 ├── cheatsheets/
 │   └── quick-reference.md        the one-pager
 ├── practice/

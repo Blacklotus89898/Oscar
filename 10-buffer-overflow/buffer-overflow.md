@@ -1,5 +1,7 @@
 # Buffer Overflow (Stack-based, x86 Windows)
 
+> 🛡️ **Defend it:** what each technique here leaves behind and how to stop it is in [attack-defense-matrix.md § 9](../12-defense/attack-defense-matrix.md).
+
 > ⚠️ **Exam relevance:** OffSec **de-emphasized** classic stack buffer overflow with the OSCP+ update — it may not appear, and there's no dedicated BOF box guaranteed. **Don't over-invest.** But the workflow is 100% mechanical and worth knowing cold: if it shows up, it's free points. Budget a day, learn the 5-step loop, move on.
 
 This covers the classic **32-bit Windows EIP-overwrite** pattern (the PEN-200 style, e.g. vulnerable apps like SLMail, Brainpan, `oscp.exe`-style binaries). You practice this in a Windows VM with Immunity Debugger + mona.py.

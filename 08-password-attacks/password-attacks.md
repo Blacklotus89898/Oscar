@@ -1,5 +1,7 @@
 # Password Attacks
 
+> 🛡️ **Defend it:** what each technique here leaves behind and how to stop it is in [attack-defense-matrix.md § 8](../12-defense/attack-defense-matrix.md).
+
 ## Online brute force / spraying — Hydra
 
 ```bash

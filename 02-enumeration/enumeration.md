@@ -1,5 +1,7 @@
 # Enumeration
 
+> 🛡️ **Defend it:** what each technique here leaves behind and how to stop it is in [attack-defense-matrix.md § 1](../12-defense/attack-defense-matrix.md).
+
 > Set a target variable to keep commands copy-pasteable:
 > ```bash
 > export IP=10.10.10.10

@@ -1,5 +1,7 @@
 # Active Directory
 
+> 🛡️ **Defend it:** what each technique here leaves behind and how to stop it is in [attack-defense-matrix.md § 6](../12-defense/attack-defense-matrix.md).
+
 **The AD set is 40/100 on the exam — the single highest-value target.** The pattern is almost always: get a **foothold** on one domain-joined host or a set of domain creds → **enumerate the domain** (BloodHound) → **harvest more creds** (Kerberoast/AS-REP/dumps) → **move laterally** → reach the **Domain Controller / Domain Admin**.
 
 > Set variables:

@@ -1,5 +1,7 @@
 # Windows Privilege Escalation
 
+> 🛡️ **Defend it:** what each technique here leaves behind and how to stop it is in [attack-defense-matrix.md § 5](../12-defense/attack-defense-matrix.md).
+
 > Goal: reach **`NT AUTHORITY\SYSTEM`** or a local Administrator. Enumerate first (automated + manual), then match a finding to a technique.
 
 ## Automated enumeration

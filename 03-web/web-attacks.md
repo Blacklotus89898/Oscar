@@ -1,5 +1,7 @@
 # Web Attacks
 
+> 🛡️ **Defend it:** what each technique here leaves behind and how to stop it is in [attack-defense-matrix.md § 2](../12-defense/attack-defense-matrix.md).
+
 > **The #1 foothold surface.** Pair with [`../02-enumeration/enumeration.md`](../02-enumeration/enumeration.md) (finding the inputs) — this doc is what you do once you've found them.
 >
 > ⚠️ **`sqlmap` is BANNED on the OSCP exam** (automated exploitation tool) — manual SQLi below is an exam requirement. You *may* use it on practice boxes (HTB/PG) to learn what to look for.

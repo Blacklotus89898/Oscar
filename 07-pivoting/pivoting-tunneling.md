@@ -1,5 +1,7 @@
 # Pivoting & Tunneling
 
+> 🛡️ **Defend it:** what each technique here leaves behind and how to stop it is in [attack-defense-matrix.md § 7](../12-defense/attack-defense-matrix.md).
+
 Once you own a host with a second network interface, use it as a jump box to reach hosts you can't touch directly. On the exam the AD set usually requires pivoting from the first machine.
 
 **Recon the pivot host first:**

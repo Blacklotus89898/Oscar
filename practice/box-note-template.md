@@ -86,7 +86,15 @@ sudo -l  /  whoami /priv
 
 ---
 
-## 7. Takeaways
+## 7. How I'd defend it
+
+<!-- one line per step of your path: the root-cause fix + the signal that would have caught you.
+     See ../12-defense/attack-defense-matrix.md -->
+| Step I used | Root-cause fix | Signal that would have caught me |
+|---|---|---|
+| | | |
+
+## 8. Takeaways
 
 - **Intended path:** 
 - **What I missed / what slowed me down:** 
