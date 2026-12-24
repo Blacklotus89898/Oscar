@@ -1,5 +1,7 @@
 # Enumeration
 
+> 🛡️ **Defend it:** what each technique here leaves behind and how to stop it is in [attack-defense-matrix.md § 1](../12-defense/attack-defense-matrix.md).
+
 > Set a target variable to keep commands copy-pasteable:
 > ```bash
 > export IP=10.10.10.10
@@ -64,6 +66,13 @@ wpscan --url http://$IP --enumerate ap,u --api-token <token>   # WordPress
 droopescan scan drupal -u http://$IP                            # Drupal
 # Joomla: joomscan; identify version → searchsploit
 ```
+
+TLS (443/8443):
+```bash
+testssl.sh $IP:443      # weak ciphers, heartbleed-class issues, SAN hostnames
+sslscan $IP:443         # quick cipher/protocol check
+```
+
 → Attacks in [`../03-web/web-attacks.md`](../03-web/web-attacks.md).
 
 ---
@@ -76,7 +85,7 @@ netexec smb $IP -u '' -p '' --shares          # NetExec (formerly crackmapexec)
 netexec smb $IP -u 'user' -p 'pass' --shares
 smbclient -L //$IP/ -N                         # list shares, no password
 smbclient //$IP/ShareName -N                   # connect to a share
-smbmap -H $IP -u null                           # readable/writable overview
+smbmap -H $IP                                   # readable/writable overview (anonymous)
 smbmap -H $IP -u user -p pass -R ShareName      # recursive listing
 
 enum4linux-ng -A $IP                            # all-in-one (users, shares, policy, OS)
@@ -98,7 +107,7 @@ nmap -p21 -sC -sV $IP
 ftp $IP            # try user "anonymous", password anything
 # inside: binary; ls -la; get <file>; put <file> (writable? maybe web-root!)
 # grab everything anonymous:
-wget -m --no-passive ftp://anonymous:anonymous@$IP
+wget -m ftp://anonymous:anonymous@$IP
 ```
 Note the FTP software+version → `searchsploit`. Anonymous **write** into a web root = instant webshell.
 

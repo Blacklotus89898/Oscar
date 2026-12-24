@@ -21,8 +21,8 @@ Log every box. The **Technique / Takeaway** column is the point — it's what yo
 
 ## Progress
 
-- Standalones rooted: **0**  (target ~40–60)
-- AD chains completed: **0**  (target ~8–12)
+- Standalones rooted: **0**  (target ~50 — same as the dashboard's /50)
+- AD chains completed: **0**  (target ~10 — same as the dashboard's /10)
 - Timed 24h simulations passed: **0**  (target 2+)
 
 ## Recurring weak spots (review before exam)

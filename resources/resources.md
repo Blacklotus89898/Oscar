@@ -59,6 +59,9 @@ Curated, high-signal links for OSCP prep. Verify anything time-sensitive against
 ## Communities
 - **NetSecFocus Discord**, **OffSec Discord**, r/oscp — for hints, motivation, and up-to-date exam experience reports.
 
+## Going beyond OSCP
+- **[post-oscp.md](post-oscp.md)** — the senior-level roadmap: cert ladder (CPTS/OSEP/CRTO/OSWE), skill matrix, 12–24 month plan, Pro Labs, reading canon.
+
 ---
 
 ### How to use these without wasting time

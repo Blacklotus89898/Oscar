@@ -43,7 +43,7 @@ Prefer a **shell** but a **credential** is often the real foothold — a valid p
 
 ## 4. Stabilize
 
-Get off a dumb reverse shell onto a real TTY before doing anything delicate. See [`../04-exploitation/shells-and-transfers.md`](../04-exploitation/shells-and-transfers.md#upgrading-your-shell).
+Get off a dumb reverse shell onto a real TTY before doing anything delicate. See [`../04-exploitation/shells-and-transfers.md`](../04-exploitation/shells-and-transfers.md#upgrading-your-shell-linux).
 
 ## 5. Local enumeration (the step people skip)
 

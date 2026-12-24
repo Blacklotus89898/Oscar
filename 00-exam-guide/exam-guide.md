@@ -14,14 +14,14 @@
 ## Scoring
 
 - **3 standalone machines** — 20 points each (typically 10 for initial/`local.txt`, 10 for privesc/`proof.txt`).
-- **1 Active Directory set** — **40 points**, awarded as a block: 10 for initial access + 10 for each of the additional machines/escalations in the domain chain. AD is scored **all-or-nothing per step** — partial credit on AD is limited, so the AD set is the highest-value, highest-priority target.
+- **1 Active Directory set** — **40 points**, split across the machines in the set (~10 per machine, ending at the DC). Partial completion still scores (owning 2 of the steps ≈ 20 points), but the **full 40 requires completing the whole chain including the DC** — so treat it as the highest-value, highest-priority target.
 - **No more bonus points.** The old +10 for lab report/exercises was removed with OSCP+.
 
 ### Passing combinations (need 70)
 
 - 40 (AD) + 3 × `local.txt` (10 each) = 70 ✅
 - 40 (AD) + 2 × `local.txt` + 1 × `proof.txt` = 70 ✅
-- 20 (partial AD) + 3 standalone fully rooted (60) = 80 ✅ (if AD partial credit applies)
+- 20 (partial AD, ~2 of the steps) + 3 standalone fully rooted (60) = 80 ✅
 - 3 standalone fully rooted (60) alone = **60 ❌ — not enough.** You essentially must engage the AD set.
 
 **Takeaway:** The AD set is 40% of the exam and hard to pass without. Prioritize AD skills.

